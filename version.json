@@ -1,9 +1,9 @@
 {
-  "version": "0.34.0",
+  "version": "0.35.0",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/7mns8/recrea-launcher-descargas/main/ReCreA-Launcher-0.34.0.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdGsyQ0JEUkZtcUxNQjViYTBzRGI2OVlPMjR6MnNKTGhIcEdHTmhLWlBDaFE3RzVNck11OHV1VjBGdkoxbDRHdWdxYXhvR3BCRUdrQzl0QUhTeUFab3hYcjVISnN5UmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDYyMzE5CWZpbGU6UmVDcmVBIExhdW5jaGVyXzAuMzQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zNC4wCmhLNmVHaFBTVlhZQWVwNGw5Q3k1dG13bnEvUjhiSGJEckNrRzNaR0JNSHROSFlTWCt4VG9Qd1k3T0duSmk0UTEyeW80Ky9zejFVWm1XOWErdHNJL0J3PT0K"
+      "url": "https://raw.githubusercontent.com/7mns8/recrea-launcher-descargas/main/ReCreA-Launcher-0.35.0.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdGsyQ0JEUkZtcU5rUlRPZkN4K0Z2ck5ockFCbkJhZG5JUU00S1pzYTVGT0piMHdYdGcrOXM3cGZxWVBVZ2xodnRFYnlxTHpqTW1tb1JkZWFXYlFhNS9rTW9qM3pFdHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY0MjYwCWZpbGU6UmVDcmVBIExhdW5jaGVyXzAuMzUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zNS4wClF1Q3pKOWYyMVg3OWVhTUFuQk0rQUxSZ0tjcnJjV3JGcHNxOWN4aitzT093dDhWenlRM25neDdSM2lva0k2amFxbWJQNUVJYnZVTnBFc3kxaHF5YUJ3PT0K"
     }
   }
 }
