@@ -1,0 +1,9 @@
+{
+  "version": "0.22.0",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://raw.githubusercontent.com/7mns8/recrea-launcher-descargas/main/ReCreA-Launcher-0.22.0.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdGsyQ0JEUkZtcUZEb1diZ3pMc0pYUjM1Y2lXWFE5UWVGODR0Vm9ISHRnTkd4Tzd6QXBtb1RUdzlxNG4yRi9YSnk1TGQ3V3ZrSGpmMCtzOTdGSHYvblBWYTNxT0FxQVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDE2MjQwCWZpbGU6UmVDcmVBIExhdW5jaGVyXzAuMjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yMi4wCjBSMmFobXFmcWlrVXd1RTM5OGE3SUpSSDFYMkpQSy9nVFhibW5LSU9uT0tvV1UvdXdVZHVJcDdqdUo1K0pyelBvZjVVdmtHM0crc1piNXEwVXk3QURRPT0K"
+    }
+  }
+}
